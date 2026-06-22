@@ -88,6 +88,8 @@ The full conference presentation (15 slides) is included here:
 
 **My role:** Co-author of the paper, and I **presented this work at TPEC 2026** at Texas A&M University.
 
+<p align="left"><img src="assets/tpec2026-badge-of-attendance.jpg" width="60%" alt="TPEC 2026 Badge of Attendance — Ishan Sharma"/></p>
+
 ## 📚 Citation
 
 > 🔗 **IEEE Xplore:** _link to be added_
