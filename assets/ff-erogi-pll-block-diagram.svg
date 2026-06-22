@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="1000" height="360" rx="14" fill="#f6f8fa"/>
+  <text x="500" y="38" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">Proposed FF-EROGI In-Loop Filter PLL — Grid Synchronization</text>
+
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- input -->
+  <text x="60" y="160" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Grid</text>
+  <text x="60" y="182" text-anchor="middle" font-size="15" font-style="italic" fill="#475569">v_abc</text>
+  <line x1="100" y1="175" x2="138" y2="175" stroke="#334155" stroke-width="2.5" marker-end="url(#ar)"/>
+
+  <!-- Box 1: FF-EROGI prefilter -->
+  <rect x="140" y="120" width="170" height="110" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="225" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">FF-EROGI</text>
+  <text x="225" y="170" text-anchor="middle" font-size="13.5" fill="#1e3a8a">Prefilter</text>
+  <text x="225" y="192" text-anchor="middle" font-size="11.5" fill="#475569">orthogonal signal gen.</text>
+  <text x="225" y="208" text-anchor="middle" font-size="11.5" fill="#475569">DC-offset + harmonic</text>
+  <text x="225" y="222" text-anchor="middle" font-size="11.5" fill="#475569">rejection (k=0.7071)</text>
+  <line x1="310" y1="175" x2="348" y2="175" stroke="#334155" stroke-width="2.5" marker-end="url(#ar)"/>
+
+  <!-- Box 2: ISC + Clarke -->
+  <rect x="350" y="120" width="170" height="110" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <text x="435" y="150" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0f172a">ISC (Lyon) +</text>
+  <text x="435" y="169" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0f172a">Clarke Transform</text>
+  <text x="435" y="192" text-anchor="middle" font-size="11.5" fill="#475569">extract fundamental</text>
+  <text x="435" y="207" text-anchor="middle" font-size="11.5" fill="#475569">positive sequence</text>
+  <text x="435" y="222" text-anchor="middle" font-size="11.5" font-style="italic" fill="#475569">(&#945;&#946; components)</text>
+  <line x1="520" y1="175" x2="558" y2="175" stroke="#334155" stroke-width="2.5" marker-end="url(#ar)"/>
+
+  <!-- Box 3: MAF + phase-lead PLL -->
+  <rect x="560" y="120" width="170" height="110" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="645" y="150" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14532d">MAF +</text>
+  <text x="645" y="169" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14532d">Phase-Lead PLL</text>
+  <text x="645" y="192" text-anchor="middle" font-size="11.5" fill="#475569">in-loop filtering with</text>
+  <text x="645" y="207" text-anchor="middle" font-size="11.5" fill="#475569">phase-delay</text>
+  <text x="645" y="222" text-anchor="middle" font-size="11.5" fill="#475569">compensation</text>
+  <line x1="730" y1="175" x2="768" y2="175" stroke="#334155" stroke-width="2.5" marker-end="url(#ar)"/>
+
+  <!-- Box 4: LR correction -->
+  <rect x="770" y="120" width="170" height="110" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="855" y="150" text-anchor="middle" font-size="14.5" font-weight="700" fill="#92400e">Linear-Regression</text>
+  <text x="855" y="169" text-anchor="middle" font-size="14.5" font-weight="700" fill="#92400e">Correction</text>
+  <text x="855" y="192" text-anchor="middle" font-size="11.5" fill="#475569">amplitude + phase</text>
+  <text x="855" y="207" text-anchor="middle" font-size="11.5" fill="#475569">error correction under</text>
+  <text x="855" y="222" text-anchor="middle" font-size="11.5" fill="#475569">off-nominal frequency</text>
+
+  <!-- outputs -->
+  <line x1="855" y1="230" x2="855" y2="268" stroke="#334155" stroke-width="2.5" marker-end="url(#ar)"/>
+  <rect x="690" y="270" width="330" height="62" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <text x="855" y="293" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Estimated grid attributes</text>
+  <text x="855" y="318" text-anchor="middle" font-size="15" fill="#1d4ed8">phase &#952;&#770;  &#183;  amplitude &#194;  &#183;  frequency f&#770;</text>
+
+  <text x="225" y="305" font-size="12.5" fill="#475569">Fast transient response &#183; robust to DC-offset, harmonics &amp; frequency drift</text>
+  <text x="225" y="324" font-size="12.5" fill="#475569">Validated on dSPACE DS1104 + MATLAB/Simulink (TPEC 2026)</text>
+</svg>
